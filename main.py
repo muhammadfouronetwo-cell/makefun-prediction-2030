@@ -23,6 +23,7 @@ def gate(text):
         raise ValueError(f"over limit: {len(text)}")
     if "2030" not in text:
         raise ValueError("year missing")
+    text.encode("utf-8")  # plain encodable text only
     return text
 
 
